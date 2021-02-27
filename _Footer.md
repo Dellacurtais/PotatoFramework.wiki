@@ -1,1 +1,1 @@
-**Dev by Maicon Gonçalez<maicon@codeinsight.com.br>**
+**Dev by Maicon Gonçalez - <maicon@codeinsight.com.br>**
